@@ -14,25 +14,38 @@
     <div class="background-glow"></div>
     <main class="container">
         <header class="header">
-            <h1 class="title">Fernanda</h1>
-            <p class="subtitle">Capturando momentos, eternizando histórias.</p>
+            <h1 class="title">Feliz Dia das Mães</h1>
+            <p class="subtitle">Para a mulher mais especial de nossas vidas.</p>
         </header>
         
         <section class="photo-card">
             <div class="image-wrapper">
-                <img src="FOTO FER.jpeg" alt="Foto de Fernanda" id="main-photo">
+                <img src="FOTO FER.jpeg" alt="Foto da Fernanda" id="main-photo">
                 <div class="image-overlay"></div>
+                <div class="hearts-container"></div>
             </div>
             <div class="photo-info">
-                <span class="badge">Destaque</span>
-                <h2>Sessão Fotográfica</h2>
-                <p>Uma composição que une luz, sombra e a essência do momento.</p>
+                <h2>Fernanda</h2>
+                <p>Mãe, seu amor é a luz que ilumina nossos dias. Obrigado por ser nossa inspiração constante!</p>
             </div>
         </section>
 
         <footer class="footer">
-            <p>&copy; 2026 Foto Fernanda. Todos os direitos reservados.</p>
+            <p>Com todo amor, para você. &hearts;</p>
         </footer>
     </main>
+    <script>
+        // Adicionando coraçõezinhos flutuantes
+        const container = document.querySelector('.hearts-container');
+        for (let i = 0; i < 15; i++) {
+            const heart = document.createElement('span');
+            heart.innerHTML = '❤';
+            heart.className = 'heart';
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.animationDelay = Math.random() * 5 + 's';
+            heart.style.fontSize = (Math.random() * 15 + 10) + 'px';
+            container.appendChild(heart);
+        }
+    </script>
 </body>
 </html>
